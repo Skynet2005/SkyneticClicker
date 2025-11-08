@@ -1,0 +1,108 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# PyInstaller
+#  Usually these files are written into /tmp, but it's good practice to ignore them
+#  (PyInstaller creates a lot of temp files in the build directory)
+build/
+dist/
+*.spec
+
+# Your specific build outputs
+auto_clicker.exe
+auto_clicker.pkg
+base_library.zip
+*.manifest
+*.exe.manifest
+
+# Packaging and distribution
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+*.egg
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs and databases
+*.log
+*.sqlite
+*.sqlite3
+
+# Testing and temporary files
+test_improved_DO_NOT_USE_YET.py
+run_as_admin.bat
+install.bat
+*.tmp
+*.bak
+*.swp
+*~
+
+# Documentation and misc
+README.md.bak
+wam-auto_clicker.txt
+rekf-auto_clicker.html
+
+# Git
+.git/
+.gitignore.bak
+
+# Exclude specific large or generated files from your tree
+Analysis-00.toc
+EXE-00.toc
+PKG-00.toc
+PYZ-00.pyz
+PYZ-01.toc
+PYZ-02.toc
+Tree-00.toc
+Tree-01.toc
+Tree-02.toc
+
+# Ignore any output executables or zips in root
+*.exe
+*.zip
+*.pkg
